@@ -19,6 +19,8 @@ The demo uses the [original ten-measurement random forest](https://github.com/ma
 
 **Liver mesh:** BodyParts3D, © The Database Center for Life Science, [FMA7197 STL](https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/blob/main/assets/BodyParts3D_data/stl/FMA7197.stl), licensed under [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/). The viewer centers, scales and shades the mesh at runtime.
 
+**Disease illustration:** The viewer applies a procedural material to the same local BodyParts3D mesh. By default, a flagged result shows the illustrative surface. The anatomy selector lets you explore either view independently. The surface treatment is an educational illustration and does not depict any specific diagnosis.
+
 ## Run the project notebook
 
 1. Open the [notebook in Colab](https://colab.research.google.com/github/manaskesarla/community-project-sem-3/blob/a9-hcv-prototype/A9%20HCV%20Screening.ipynb).
