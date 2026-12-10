@@ -39,6 +39,16 @@
                 <button type="button" id="reset-view">Reset view</button>
               </div>
             </div>
+            <div class="anatomy-options" id="anatomy-options" hidden>
+              <label for="anatomy-selection">Explore anatomy</label>
+              <select id="anatomy-selection" aria-describedby="anatomy-note">
+                <option value="prediction">Follow prediction</option>
+                <option value="healthy">Healthy liver</option>
+                <option value="illustrative">Illustrative diseased liver</option>
+              </select>
+              <p id="anatomy-example" aria-live="polite"></p>
+              <p id="anatomy-note">Educational illustration. Surface changes do not represent a specific disease or show a patient’s liver.</p>
+            </div>
           </section>
           <section class="prediction" aria-labelledby="prediction-title">
             <div class="result-heading">

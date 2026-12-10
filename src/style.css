@@ -31,7 +31,7 @@ button:active { background: var(--rule); }
 button:disabled { background: var(--disabled-fill); color: var(--muted); cursor: not-allowed; }
 button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 button[aria-pressed="true"]:active { background: var(--ink); }
-a:focus-visible, button:focus-visible, input:focus-visible, #prediction-title:focus-visible {
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, #prediction-title:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 3px;
 }
@@ -98,6 +98,18 @@ h2 { font-size: 1.125rem; font-weight: 700; }
 .anatomy-footer { align-items: center; padding-top: 8px; }
 .view-controls { display: flex; flex-wrap: wrap; gap: 4px; }
 .view-controls button[data-turn] { min-width: 44px; font-size: 1.125rem; }
+.anatomy-options { margin-top: 8px; font-size: .875rem; color: var(--muted); }
+.anatomy-options label { margin-inline-end: 8px; }
+.anatomy-options select {
+  max-width: 100%;
+  min-height: 44px;
+  padding: 4px 8px;
+  border: 1px solid var(--edge);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+#anatomy-example { margin-top: 4px; font-weight: 600; color: var(--ink); }
 
 .prediction { border-top: 2px solid var(--accent); padding-top: 12px; }
 .prediction h2 { font-size: .875rem; }
